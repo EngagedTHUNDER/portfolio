@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "about": "Om meg",
+    "skills": "Kompetanse",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "greeting": "Hei, jeg er",
+    "role": "Frontend-utvikler",
+    "intro": "Jeg bygger raske, pene og brukervennlige nettsider – med øye for detaljer og en bakgrunn innen spillutvikling.",
+    "contactCta": "Kontakt meg",
+    "cv": "Last ned CV"
+  },
+  "about": {
+    "title": "Om meg",
+    "paragraphs": [
+      "Siden 2023 har jeg jobbet som systemutvikler hos Videvox, der jeg bygger webapplikasjoner i React og Angular med TypeScript og jobber med nettsider i WordPress og GRAV.",
+      "Bakgrunnen min er spillutvikling – jeg studerte datavitenskap ved Blekinge Tekniska Högskola – og derfra har jeg med meg følelsen for at ting skal føles riktige, ikke bare fungere. Jeg bruker AI-verktøy hver dag, men går alltid gjennom det de produserer."
+    ]
+  },
+  "skills": {
+    "title": "Kompetanse",
+    "groups": {
+      "frontend": "Frontend",
+      "cms": "CMS",
+      "tools": "Verktøy",
+      "ai": "AI-verktøy",
+      "backend": "Backend & spill"
+    }
+  },
+  "contact": {
+    "title": "Kontakt",
+    "text": "Ser du etter en frontend-utvikler, eller vil du bare si hei? Send en e-post, så snakkes vi.",
+    "cta": "Send e-post"
+  },
+  "footer": {
+    "builtWith": "Bygget med Next.js, Tailwind CSS og Vercel"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "role": "Frontend developer",
+    "intro": "I build fast, good-looking and user-friendly websites – with an eye for detail and a background in game development.",
+    "contactCta": "Contact me",
+    "cv": "Download CV"
+  },
+  "about": {
+    "title": "About me",
+    "paragraphs": [
+      "Since 2023 I've been working as a systems developer at Videvox, where I build web applications in React and Angular with TypeScript and work on websites in WordPress and GRAV.",
+      "My background is in game development – I studied computer science at Blekinge Institute of Technology – and that's where I picked up the feeling that things should feel right, not just work. I use AI tools every day, but I always review what they produce."
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "groups": {
+      "frontend": "Frontend",
+      "cms": "CMS",
+      "tools": "Tools",
+      "ai": "AI tools",
+      "backend": "Backend & games"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "text": "Looking for a frontend developer, or just want to say hi? Send me an email and we'll talk.",
+    "cta": "Send email"
+  },
+  "footer": {
+    "builtWith": "Built with Next.js, Tailwind CSS and Vercel"
+  }
+}
